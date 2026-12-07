@@ -1,6 +1,6 @@
 {
   "server": "http://mytv.lmpl.net:8080",
-  "notice": "This app is made by Yahya The Great",
+  "notice": "",
   "latest_version_code": 1,
   "download_url": "",
   "force_update": false
